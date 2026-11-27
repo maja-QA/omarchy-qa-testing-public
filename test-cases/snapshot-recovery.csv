@@ -1,0 +1,2 @@
+Test Case ID,Title,Priority,Preconditions,Test Steps,Expected Result
+REC-001,Restore stable baseline snapshot,High,Stable baseline snapshot exists and VM is operational,1. Start Omarchy; 2. Unlock encrypted disk; 3. Open terminal; 4. Execute touch ~/snapshot-test.txt; 5. Execute ls -l ~/snapshot-test.txt; 6. Shut down VM; 7. Restore stable baseline snapshot using virt-manager; 8. Start VM; 9. Unlock encrypted disk; 10. Execute ls -l ~/snapshot-test.txt,Temporary test file no longer exists and Omarchy boots successfully with a functional desktop and terminal

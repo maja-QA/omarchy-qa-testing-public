@@ -1,0 +1,7 @@
+Test Case ID,Title,Priority,Preconditions,Test Steps,Expected Result
+BR-001,Browser migration notification,Medium,Eligible installation upgraded from Stable to RC,1. Access desktop after upgrade; 2. Observe notifications,Switch to Chrome notification is displayed
+BR-002,Chrome installation,High,Switch to Chrome notification is displayed,1. Select Switch to Chrome; 2. Allow installation to complete; 3. Execute pacman -Q google-chrome,Installation completes and Chrome package is installed
+BR-003,Chrome launch,High,Chrome is installed,1. Launch Chrome; 2. Navigate to chrome://version,Chrome opens successfully and displays its version information
+BR-004,Web browsing,High,Chrome is running and internet is available,1. Enter a publicly accessible website URL; 2. Press Enter,Website loads successfully
+BR-005,Media playback,Medium,Chrome is running and internet is available,1. Navigate to YouTube; 2. Select a video; 3. Start playback,Video plays successfully and audio is audible
+BR-006,Default browser verification,High,Chrome migration is complete,1. Execute xdg-settings get default-web-browser; 2. Execute xdg-open https://example.com; 3. Navigate to chrome://version,Default browser launcher opens Google Chrome successfully

@@ -1,0 +1,34 @@
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+*.secret
+credentials.json
+secrets/
+
+# Private testing evidence
+evidence/raw/
+evidence/private/
+*.log
+*.dump
+
+# Virtual machine files
+*.qcow2
+*.vdi
+*.vmdk
+*.iso
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db

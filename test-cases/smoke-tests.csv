@@ -1,0 +1,17 @@
+Test Case ID,Title,Priority,Preconditions,Test Steps,Expected Result
+ST-001,System startup,High,Omarchy is installed and VM is powered off,1. Start the VM; 2. Unlock the encrypted disk; 3. Observe startup,System boots successfully and desktop becomes accessible
+ST-002,Encrypted disk unlock,High,VM displays disk encryption prompt,1. Enter valid encryption passphrase; 2. Press Enter,Encrypted disk unlocks and system continues booting
+ST-003,Desktop wallpaper,Medium,Desktop is loaded,1. Observe desktop background,Wallpaper is displayed without graphical corruption
+ST-004,Top bar visibility,Medium,Desktop is loaded,1. Observe the top bar,Top bar and workspace indicators are displayed correctly
+ST-005,Notifications,Medium,Desktop is loaded and a notification is available,1. Observe the notification,Notification is displayed with readable content
+ST-006,Terminal launch,High,Desktop is loaded,1. Press Super + Enter,Terminal opens successfully
+ST-007,Terminal command execution,High,Terminal is open,1. Enter omarchy version; 2. Press Enter,Command executes and displays the installed Omarchy version
+ST-008,Omarchy menu,High,Desktop is loaded,1. Press Super + Space,Omarchy menu opens and available options are displayed
+ST-009,Keyboard shortcuts cheatsheet,Medium,Desktop is loaded,1. Press Super + K,Keyboard shortcuts cheatsheet is displayed
+ST-010,Browser and web application launch,High,Internet connection is available,1. Open application launcher; 2. Launch browser or web application,Selected application opens successfully
+ST-011,Internet connectivity,High,Browser is open,1. Navigate to a publicly accessible website,Website loads successfully
+ST-012,Workspace switching,High,Desktop is loaded,1. Open terminal on workspace 1; 2. Press Super + 2 using the top-row number key; 3. Press Super + 1,Workspaces switch correctly and terminal remains on its original workspace
+ST-013,Automatic window tiling,High,Desktop is loaded,1. Open two terminal windows; 2. Observe layout; 3. Close one window,Windows tile without overlapping and remaining window expands automatically
+ST-014,Mouse interaction,High,Desktop is loaded,1. Move mouse pointer; 2. Click a visible application or menu item,Pointer moves correctly and selected UI element responds
+ST-015,YouTube media playback,Medium,Internet connection is available,1. Launch YouTube; 2. Select a video; 3. Start playback,Video plays successfully and audio is audible
+ST-016,Google Maps functionality,Medium,Internet connection is available,1. Launch Google Maps; 2. Pan the map; 3. Zoom in and out,Map loads and responds correctly to user interactions
