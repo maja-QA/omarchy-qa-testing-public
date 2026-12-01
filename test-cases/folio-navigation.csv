@@ -1,0 +1,17 @@
+Test Case ID,Title,Preconditions,Test Steps,Expected Result,Actual Result,Status,Notes
+NAV-001,Launch Folio,Omarchy operational and Folio installed,Launch Folio from the application launcher,Folio opens successfully,Folio opened successfully,Pass,
+NAV-002,Navigate using sidebar,Folio running,Click Documents in the sidebar,Documents directory opens,Documents directory opened,Pass,
+NAV-003,Navigate to home using keyboard shortcut,Folio running in a directory outside home,Press Alt+Home,Home directory opens,Home directory opened successfully,Pass,Use Alt+Fn+Left Arrow on the test laptop
+NAV-004,Display existing home directory file,folio-test.txt exists in home directory,Navigate to home and locate folio-test.txt,Existing test file is displayed,File visible in full-width window,Pass,OBS-004
+NAV-005,Show hidden files,Folio running with hidden files disabled,Press Ctrl+H,Hidden files become visible,Hidden files became visible,Pass,
+NAV-006,Hide hidden files,Hidden files currently visible,Press Ctrl+H,Hidden files are no longer displayed,Hidden files successfully hidden,Pass,
+NAV-007,Navigate using home shorthand,Folio running,Press Ctrl+L; enter ~; press Enter,Home directory opens,Home directory opened,Pass,
+NAV-008,Navigate using absolute home path,Folio running,Press Ctrl+L; enter /home/mae; press Enter,Home directory opens,Home directory opened during retest,Pass,
+NAV-009,Navigate using absolute Documents path,Folio running,Press Ctrl+L; enter /home/mae/Documents; press Enter,Documents directory opens,Documents directory opened during retest,Pass,
+NAV-010,Navigate using home-relative path,Folio running,Press Ctrl+L; enter ~/Documents; press Enter,Documents directory opens,Documents directory opened,Pass,
+NAV-011,Navigate to temporary directory,Folio running,Press Ctrl+L; enter /tmp; press Enter,Temporary directory opens,Temporary directory opened during retest,Pass,
+NAV-012,Navigate to root directory,Folio running,Press Ctrl+L; enter /; press Enter,Root directory opens,Root directory opened,Pass,
+NAV-013,Display directory contents in list view,Folio displaying root directory,Switch to list view,Root directory contents are displayed as a list,Root directory contents displayed correctly,Pass,
+NAV-014,Display directory contents in grid view,Folio displaying root directory,Switch to grid view,Root directory contents are displayed in a grid,Root directory contents displayed correctly,Pass,
+NAV-015,Display directory contents in column view,Folio displaying root directory in full-width window,Switch to column view; select bin,Parent directory and selected directory contents are displayed,Both directory columns displayed correctly,Pass,
+NAV-016,Resize window in column view,Folio running in column view,Reduce window width; observe directory columns; restore window width,Directory navigation remains understandable and usable,Parent directory column hidden at narrow window width,Inconclusive,OBS-005; intended behaviour requires verification

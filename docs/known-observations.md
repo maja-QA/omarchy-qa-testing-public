@@ -166,3 +166,29 @@ Observations may be reclassified as confirmed defects when sufficient evidence e
 - Relevant environmental conditions.
 
 Observations will be reviewed during subsequent release testing and updated when additional evidence becomes available.
+
+## 7. Folio Exploratory Testing 2026-12-01
+
+**Environment:** Omarchy 4.6.0rc1-2
+**Application:** Folio 0.7.5-2
+**Related exploratory session:** EXP-001
+
+### OBS-004 — File initially not visible in home directory
+
+- **Description:** The file `folio-test.txt` was not initially visible in Folio while browsing the home directory.
+- **Verification:** The file's existence was confirmed through the terminal. It was subsequently visible in Folio when the application occupied the full desktop width.
+- **Actual impact:** Temporary difficulty locating an existing file through the graphical interface.
+- **Status:** Functional defect not confirmed.
+- **Follow-up:** Investigate whether window dimensions or display modes affect file visibility.
+
+### OBS-005 — Parent directory column hidden in narrow windows
+
+- **Description:** In column view, reducing the available window width can hide the parent directory column while displaying the contents of a selected directory.
+- **Verification:** When navigating to `/`, the narrow application window displayed the contents of the selected `bin` directory. Increasing the window width revealed both the root directory contents and the selected directory contents.
+- **Actual impact:** Potential confusion regarding which directory contents are currently displayed.
+- **Status:** Potential usability issue; intended behaviour not established.
+- **Follow-up:** Investigate column-view behaviour across different window dimensions and verify the intended design.
+
+### Summary
+
+Two observations were recorded during exploratory navigation testing. None has been classified as a confirmed software defect. Further investigation may be required before external reporting.
