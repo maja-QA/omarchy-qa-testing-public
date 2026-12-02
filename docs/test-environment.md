@@ -50,9 +50,11 @@ This configuration enables independent testing of stable releases and release ca
 | Omarchy | 4.5.0-3 | 4.6.0rc1-2 |
 | Release channel | Stable | RC |
 | Linux kernel | 7.2.15-1-omarchy | 7.3.6-1-omarchy |
-| Hyprland | 0.56.2 | Not yet recorded |
+| Hyprland | 0.56.2 | 0.57.2 |
+| Folio | Not tested | 0.7.5-2 |
 | Browser | Not recorded | Google Chrome 158.0.8127.88 |
-| Test date | 2026-11-26 | 2026-11-27 |
+| Release validation date | 2026-11-26 | 2026-11-27 |
+| Folio exploratory testing dates | N/A | 2026-12-01 and 2026-12-02 |
 
 ## 5. Virtual Display Configuration
 

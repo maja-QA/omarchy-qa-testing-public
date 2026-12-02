@@ -13,6 +13,8 @@ Observations are maintained across releases to support regression analysis, furt
 | OBS-001 | Intel TDX not supported | Present | Present | Environment limitation |
 | OBS-002 | Duplicate Fcitx5 D-Bus service name | Present | Present | Open — investigation required |
 | OBS-003 | Login keyring failed to unlock | Present | Present | Open — investigation required |
+| OBS-004 | File initially not visible in Folio | Not tested | Observed | Functional defect not confirmed |
+| OBS-005 | Parent directory column hidden in narrow windows | Not tested | Observed | Potential usability issue |
 
 ## 3. Detailed Observations
 
@@ -36,7 +38,7 @@ The current virtualization environment does not provide Intel Trust Domain Exten
 
 **Observed impact:**
 
-No functional impact identified during smoke or regression testing.
+No functional impact identified within the executed test scope.
 
 **Classification:** Environment limitation.
 
@@ -70,12 +72,13 @@ Possible effects on input method functionality or multilingual keyboard input.
 
 **Observed impact:**
 
-No functional impact identified within the executed test scope. Dedicated input method testing has not yet been performed.
+No functional impact identified within the executed test scope.
+
+Keyboard layout switching between US and Macedonian layouts and Cyrillic text input were successfully verified on 2026-12-02. Dedicated Fcitx5 input method testing has not yet been performed.
 
 **Further investigation:**
 
-- Verify keyboard layout switching.
-- Test multilingual text input.
+- Perform dedicated Fcitx5 input method testing.
 - Investigate existing GitHub issues.
 - Determine whether the observation occurs outside the virtualized environment.
 
@@ -147,7 +150,7 @@ No functional impact identified within the executed test scope. Dedicated creden
 |---|---|---|
 | Failed system services | 0 | 0 |
 | Failed user services | 0 | 0 |
-| Observed journal errors | 3 | 3 |
+| Distinct journal observations recorded | 3 | 3 |
 | Confirmed defects associated with observations | 0 | 0 |
 
 All three observations were present before and after the upgrade from Stable to RC.
@@ -169,9 +172,9 @@ Observations will be reviewed during subsequent release testing and updated when
 
 ## 7. Folio Exploratory Testing 2026-12-01
 
-**Environment:** Omarchy 4.6.0rc1-2
-**Application:** Folio 0.7.5-2
-**Related exploratory session:** EXP-001
+- **Environment:** Omarchy 4.6.0rc1-2
+- **Application:** Folio 0.7.5-2
+- **Related exploratory session:** EXP-001
 
 ### OBS-004 — File initially not visible in home directory
 

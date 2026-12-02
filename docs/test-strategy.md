@@ -17,7 +17,7 @@ The primary goal is to provide reliable, reproducible and actionable testing fee
 
 ## 3. System Under Test (SUT)
 
-Omarchy, an Arch Linux-based operating system using the Hyprland desktop environment.
+Omarchy, an Arch Linux-based operating system using Hyprland as its Wayland compositor.
 
 ### In Scope
 
@@ -141,3 +141,34 @@ Testing is currently performed by a single independent tester within a virtualiz
 Results are limited to the tested configurations, executed scenarios and available resources. Virtualization-specific behaviour may differ from physical hardware.
 
 This strategy is maintained independently and does not represent the official Omarchy QA process.
+
+## 13. Test Result Classification
+
+| Status | Definition |
+|---|---|
+| Pass | The observed result satisfies the expected result. |
+| Fail | The observed result does not satisfy the expected result. |
+| Inconclusive | Available evidence is insufficient to determine whether the expected result has been satisfied. |
+| Blocked | Test execution cannot proceed due to an unmet prerequisite or environmental issue. |
+| Not Run | The test case has not yet been executed. |
+
+A failed test does not automatically establish a confirmed software defect. Further investigation may be required to determine the cause of the failure.
+
+## 14. Future Test Automation Strategy
+
+Testing is currently performed manually, supported by terminal-based verification where appropriate.
+
+Future automation activities will prioritize:
+
+- Repetitive smoke and regression test scenarios.
+- File system operations and data integrity verification.
+- Automated test data preparation and cleanup.
+- Application launch and system health checks.
+- Selected graphical user interface interactions.
+- Reusable and maintainable automated test scripts.
+
+Automation tools will be evaluated according to their compatibility with the system under test, reliability and maintainability.
+
+Manual exploratory and usability testing will continue alongside automated testing.
+
+Automated test coverage will be introduced incrementally, prioritizing stable, repeatable and high-risk scenarios.

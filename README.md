@@ -89,7 +89,7 @@ Detailed environment specifications are available in [Test Environment](docs/tes
 
 All 56 structured Folio test scenarios were executed.
 
-Inconclusive results represent scenarios where intended application behaviour or sufficient evidence could not be fully established. They are not classified as confirmed software defects.
+Inconclusive results represent scenarios where the intended application behaviour could not be established or available evidence was insufficient to determine a definitive Pass or Fail result. They are not classified as confirmed software defects.
 
 Results apply only to the executed test scenarios, application versions and documented environment.
 
@@ -112,7 +112,7 @@ Focused on file and directory manipulation, input validation, boundary values, U
 
 Key testing achievements:
 
-- Verified the filesystem filename length boundary using 254, 255 and 256-byte inputs.
+- Performed boundary value testing using 254, 255 and 256-byte filenames.
 - Verified Cyrillic filename and directory operations.
 - Validated recursive directory copying and deletion.
 - Tested Replace, Skip and Keep Both conflict resolution options.
@@ -170,7 +170,6 @@ Graphical application behaviour is supplemented by terminal-based verification t
 - `test-execution/` — Test execution reports organized by release.
 - `exploratory-testing/` — Testing charters, session reports and findings.
 - `bug-reports/` — Defect reports and reporting templates.
-- `evidence/` — Intended storage for sanitized screenshots and system logs.
 
 ## Project Status
 
