@@ -128,3 +128,27 @@ Potential virtualization-related issues are investigated before being classified
 ## 10. Environment Maintenance
 
 Environment specifications are updated whenever relevant hardware, software, release channels or virtual machine configurations change.
+
+## 11. Environment Configuration Changes
+
+### 2026-12-02 — Macedonian Keyboard Layout
+
+- **Reason:** Support Unicode and Cyrillic filename testing in Folio.
+- **Configuration file:** `~/.config/hypr/input.lua`
+- **Previous keyboard layout:** US (`us`)
+- **Updated keyboard layouts:** US and Macedonian (`us,mk`)
+- **Layout switching shortcut:** Left Alt + Right Alt
+- **Configuration backup:** `~/.config/hypr/input.lua.bak`
+- **Baseline snapshots:** Unchanged.
+- **Classification:** Test environment configuration change, not a software defect.
+
+### 2026-12-02 — Host Mouse Shortcut Interference
+
+- **Affected functionality:** Individual item selection using Alt + Click in Folio.
+- **Initial behaviour:** Inconsistent selection of multiple individual items.
+- **Investigation:** Linux Mint Cinnamon was configured to use Alt as its window manipulation modifier.
+- **Isolation method:** Temporarily disabled the host mouse modifier using `gsettings`.
+- **Retest result:** Alt + Click selection and deselection worked correctly.
+- **Related test cases:** FO-029 and FO-030.
+- **Environment restoration:** Original Linux Mint configuration restored after testing.
+- **Classification:** Host environment interference; no Folio defect confirmed.
